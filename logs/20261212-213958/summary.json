@@ -1,0 +1,18 @@
+[
+  {
+    "fencing": 0,
+    "paused_at": "2026-12-12T18:40:27.318378+00:00",
+    "leader_event": "2026-12-12T18:40:42.024056400Z B LEADER epoch=2 session_ms=10000",
+    "failover_s": 14.706,
+    "checkpoint": 5,
+    "pointer": "POINTER version=2 value=A:1 results=A,B"
+  },
+  {
+    "fencing": 1,
+    "paused_at": "2026-12-12T18:41:15.077706+00:00",
+    "leader_event": "2026-12-12T18:41:26.019724400Z B LEADER epoch=2 session_ms=10000",
+    "failover_s": 10.942,
+    "checkpoint": 5,
+    "pointer": "POINTER version=1 value=B:2 results=B"
+  }
+]

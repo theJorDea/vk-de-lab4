@@ -1,0 +1,4 @@
+2026-12-12T18:40:05.645545+00:00 srvr 3 servers {22181: 'follower', 22182: 'follower', 22183: 'leader'}
+2026-12-12T18:40:08.753419+00:00 srvr 2 servers, stopped former leader zk3 {22181: 'follower', 22182: 'leader', 22183: 'unreachable'}
+2026-12-12T18:40:13.107061+00:00 srvr 1 server, additionally stopped zk1 {22181: 'unreachable', 22182: 'not serving', 22183: 'unreachable'}
+2026-12-12T18:40:21.701453+00:00 srvr 3 servers restored {22181: 'follower', 22182: 'leader', 22183: 'follower'}
